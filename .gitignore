@@ -1,0 +1,32 @@
+# compiled binaries
+ml_engine
+inspect_onnx
+test_weight_loader
+test_neon
+run_inference
+benchmark_all
+benchmark_int8
+benchmark_tilesize
+
+# build artifacts
+build/
+*.o
+*.dSYM
+
+# model files (too large for git)
+models/*.gz
+
+# python cache
+__pycache__/
+*.pyc
+
+# Mac system files
+.DS_Store
+
+# generated protobuf (run protoc yourself, see README)
+generated/
+
+# model files (run train_mnist.py to generate)
+models/*.onnx
+models/*.pt
+models/*.data
